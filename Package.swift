@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "RewardsConnectSDK",
-            url: "https://releases.adjoe.io/files/playtime/ios/advertise/1.4.1/RewardsConnectSDK.zip",
-            checksum: "7ee04b8313618e1723e622a68fed31eb62616559e90ebc7c2b80a0c336f50fb0"
+            url: "https://releases.adjoe.io/files/playtime/ios/advertise/1.5.0/RewardsConnectSDK.zip",
+            checksum: "12248d014fbf8688899297bb1eb0ead8e66130a0d7646a344aa900f476319672"
         )
     ]
 )
